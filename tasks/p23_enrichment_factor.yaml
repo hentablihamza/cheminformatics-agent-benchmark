@@ -1,0 +1,27 @@
+id: p23_enrichment_factor
+family: modelling
+title: EF1% for a given ranking
+tier: medium
+category: enrichment
+prompt: |
+  p23_ranking.csv (id, score, active) is the output of a virtual screen: a higher score means ranked earlier;
+  active is the ground truth (1/0). Rank by score descending (ties: id ascending). The top 1% has
+  n_top = ceil(0.01 * N) molecules. EF1% = (actives in top n_top / n_top) / (total actives / N).
+  Write answer.json:
+    n_top       (int)    size of the top 1%
+    hits_in_top (int)    actives among them
+    ef1         (float)  enrichment factor at 1%
+inputs:
+- data/p23_ranking.csv
+answer_file: answer.json
+gold: gold/p23_enrichment_factor.json
+scoring:
+- key: n_top
+  mode: number
+  tol_abs: 0
+- key: hits_in_top
+  mode: number
+  tol_abs: 0
+- key: ef1
+  mode: number
+  tol_abs: 0.01
