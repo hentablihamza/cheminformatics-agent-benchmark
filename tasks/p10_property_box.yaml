@@ -1,0 +1,29 @@
+id: p10_property_box
+family: descriptors
+title: Flag compounds outside a property box
+tier: medium
+category: property-filter
+prompt: |
+  A compound is inside the box only if ALL of these hold (RDKit descriptors, default settings):
+    mw:    150 <= Descriptors.MolWt <= 500
+    clogp: -0.5 <= Crippen.MolLogP <= 4.0
+    tpsa:  rdMolDescriptors.CalcTPSA <= 110
+    hbd:   Lipinski.NumHDonors <= 3
+    rotb:  CalcNumRotatableBonds(mol, NumRotatableBondsOptions.Strict) <= 8
+  Write answer.json:
+    n_outside   (int)     number of compounds outside the box
+    outside_ids (list)    their ids
+    violations  (object)  id -> list of violated rule names (mw, clogp, tpsa, hbd, rotb), outside compounds only
+inputs:
+- data/drugs.csv
+answer_file: answer.json
+gold: gold/p10_property_box.json
+scoring:
+- key: n_outside
+  mode: number
+  tol_abs: 0
+- key: outside_ids
+  mode: id_set
+  metric: exact
+- key: violations
+  mode: dict_set
