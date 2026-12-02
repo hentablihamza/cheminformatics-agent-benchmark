@@ -1,0 +1,27 @@
+id: p01_sdf_valence
+family: parsing
+title: Count SDF molecules failing sanitization
+tier: easy
+category: sanitization
+prompt: |
+  p01_mols.sdf holds a mix of valid molecules and molecules with impossible valences.
+  Read every record WITHOUT sanitizing, then call RDKit's Chem.SanitizeMol on each one;
+  a molecule "fails" if SanitizeMol raises. The molecule id is the SDF title line (_Name).
+  Write answer.json:
+    n_total    (int)   number of records in the file
+    n_failed   (int)   number of records that fail sanitization
+    failed_ids (list)  ids (_Name) of the failing records
+inputs:
+- data/p01_mols.sdf
+answer_file: answer.json
+gold: gold/p01_sdf_valence.json
+scoring:
+- key: n_total
+  mode: number
+  tol_abs: 0
+- key: n_failed
+  mode: number
+  tol_abs: 0
+- key: failed_ids
+  mode: id_set
+  metric: exact
