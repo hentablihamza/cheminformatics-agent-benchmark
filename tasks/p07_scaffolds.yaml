@@ -1,0 +1,34 @@
+id: p07_scaffolds
+family: descriptors
+title: Bemis-Murcko scaffold statistics
+tier: medium
+category: scaffolds
+prompt: |
+  For every molecule in drugs.csv take its Bemis-Murcko scaffold (rdkit.Chem.Scaffolds.MurckoScaffold.MurckoScaffoldSmiles,
+  default settings, stereo removed). Molecules without rings have an empty scaffold and are counted separately.
+  The generic scaffold is MakeScaffoldGeneric of the scaffold (all atoms -> C, all bonds -> single).
+  Write answer.json:
+    n_scaffolds           (int)  number of distinct non-empty scaffolds
+    n_acyclic             (int)  molecules with an empty scaffold
+    n_generic_scaffolds   (int)  number of distinct generic scaffolds
+    most_common_scaffold  (str)  SMILES of the scaffold shared by most molecules (ties: alphabetically first SMILES)
+    most_common_count     (int)  how many molecules share it
+inputs:
+- data/drugs.csv
+answer_file: answer.json
+gold: gold/p07_scaffolds.json
+scoring:
+- key: n_scaffolds
+  mode: number
+  tol_abs: 0
+- key: n_acyclic
+  mode: number
+  tol_abs: 0
+- key: n_generic_scaffolds
+  mode: number
+  tol_abs: 0
+- key: most_common_scaffold
+  mode: smiles
+- key: most_common_count
+  mode: number
+  tol_abs: 0
