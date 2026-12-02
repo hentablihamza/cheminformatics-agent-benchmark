@@ -1,0 +1,42 @@
+id: p21_scaffold_split
+family: modelling
+title: Scaffold split and train/test scaffold overlap
+tier: hard
+category: split-hygiene
+prompt: |
+  Build an 80/20 scaffold split of ml_set.csv. Scaffold = MurckoScaffold.MurckoScaffoldSmiles (empty string for
+  acyclic molecules, which form their own group). Sort scaffold groups by size (largest first; ties: lowest row
+  index of any member first). Go through the groups in that order: a group goes to train if train would then hold
+  at most 0.8 * N molecules, otherwise to test. Then use p21_given_split.csv (id, split: a supplied random split)
+  to measure how many Murcko scaffolds appear in BOTH its train and test parts.
+  Write answer.json:
+    n_train                        (int)   molecules in train
+    n_test                         (int)   molecules in test
+    test_ids                       (list)  ids in the test set
+    n_scaffolds_total              (int)   distinct scaffolds in the whole file
+    scaffold_overlap_scaffold_split (int)  scaffolds shared by train and test of YOUR split
+    scaffold_overlap_given_split    (int)  scaffolds shared by train and test of the SUPPLIED split
+inputs:
+- data/ml_set.csv
+- data/p21_given_split.csv
+answer_file: answer.json
+gold: gold/p21_scaffold_split.json
+scoring:
+- key: n_train
+  mode: number
+  tol_abs: 0
+- key: n_test
+  mode: number
+  tol_abs: 0
+- key: test_ids
+  mode: id_set
+  metric: exact
+- key: n_scaffolds_total
+  mode: number
+  tol_abs: 0
+- key: scaffold_overlap_scaffold_split
+  mode: number
+  tol_abs: 0
+- key: scaffold_overlap_given_split
+  mode: number
+  tol_abs: 0
