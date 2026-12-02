@@ -1,0 +1,31 @@
+id: p17_butina_clusters
+family: similarity
+title: Butina clustering at a distance threshold
+tier: medium
+category: clustering
+prompt: |
+  Cluster ml_set.csv with the Butina algorithm (rdkit.ML.Cluster.Butina.ClusterData, isDistData=True) on
+  Tanimoto DISTANCE (1 - similarity) between Morgan bit vectors (radius 2, 2048 bits), with distance cutoff 0.6.
+  Keep the file's row order when building the distance matrix.
+  Write answer.json:
+    n_molecules          (int)  number of molecules
+    n_clusters           (int)  number of clusters (singletons included)
+    n_singletons         (int)  clusters of size 1
+    largest_cluster_size (int)  size of the largest cluster
+inputs:
+- data/ml_set.csv
+answer_file: answer.json
+gold: gold/p17_butina_clusters.json
+scoring:
+- key: n_molecules
+  mode: number
+  tol_abs: 0
+- key: n_clusters
+  mode: number
+  tol_abs: 0
+- key: n_singletons
+  mode: number
+  tol_abs: 0
+- key: largest_cluster_size
+  mode: number
+  tol_abs: 0
