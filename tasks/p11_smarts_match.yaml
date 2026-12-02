@@ -1,0 +1,22 @@
+id: p11_smarts_match
+family: substructure
+title: Run a given SMARTS over a library
+tier: easy
+category: smarts
+prompt: |
+  Return every molecule in drugs.csv that matches the SMARTS  c[SX4](=O)(=O)[NX3;H2]  (primary aryl sulfonamide),
+  using Mol.HasSubstructMatch on the molecules as given (no added hydrogens, chirality ignored).
+  Write answer.json:
+    n_matches    (int)   number of matching molecules
+    matching_ids (list)  their ids
+inputs:
+- data/drugs.csv
+answer_file: answer.json
+gold: gold/p11_smarts_match.json
+scoring:
+- key: n_matches
+  mode: number
+  tol_abs: 0
+- key: matching_ids
+  mode: id_set
+  metric: exact
