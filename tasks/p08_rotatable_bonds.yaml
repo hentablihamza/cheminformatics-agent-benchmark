@@ -1,0 +1,23 @@
+id: p08_rotatable_bonds
+family: descriptors
+title: Rotatable bonds under one stated definition
+tier: medium
+category: rotatable-bond-definition
+prompt: |
+  Count rotatable bonds for every molecule in drugs.csv using the RDKit "Strict" definition:
+  rdMolDescriptors.CalcNumRotatableBonds(mol, rdMolDescriptors.NumRotatableBondsOptions.Strict)
+  (the NonStrict and Default counts differ and are NOT accepted).
+  Write answer.json:
+    rotatable_bonds (object)  id -> int
+    total           (int)     sum over all molecules
+inputs:
+- data/drugs.csv
+answer_file: answer.json
+gold: gold/p08_rotatable_bonds.json
+scoring:
+- key: rotatable_bonds
+  mode: dict_number
+  tol_abs: 0
+- key: total
+  mode: number
+  tol_abs: 0
