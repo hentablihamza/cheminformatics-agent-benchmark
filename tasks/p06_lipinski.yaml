@@ -1,0 +1,29 @@
+id: p06_lipinski
+family: descriptors
+title: MW/cLogP/TPSA/HBD/HBA and Lipinski pass count
+tier: easy
+category: descriptors
+prompt: |
+  For every molecule in drugs.csv compute, with RDKit: mw = Descriptors.MolWt, clogp = Crippen.MolLogP,
+  tpsa = rdMolDescriptors.CalcTPSA, hbd = Lipinski.NumHDonors, hba = Lipinski.NumHAcceptors (all default
+  settings, on the molecule as given; do not add hydrogens). Round mw, clogp and tpsa to 4 decimals.
+  A molecule passes Lipinski's rule of five if it has ZERO violations of: mw <= 500, clogp <= 5, hbd <= 5, hba <= 10.
+  Write answer.json:
+    properties           (object)  id -> {"mw": float, "clogp": float, "tpsa": float, "hbd": int, "hba": int}
+    lipinski_pass_count  (int)     number of molecules with zero violations
+inputs:
+- data/drugs.csv
+answer_file: answer.json
+gold: gold/p06_lipinski.json
+scoring:
+- key: properties
+  mode: table_number
+  tol:
+    mw: 0.01
+    clogp: 0.01
+    tpsa: 0.01
+    hbd: 0
+    hba: 0
+- key: lipinski_pass_count
+  mode: number
+  tol_abs: 0
