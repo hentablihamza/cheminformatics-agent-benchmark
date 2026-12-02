@@ -1,0 +1,26 @@
+id: p16_tanimoto_top10
+family: similarity
+title: Top 10 Tanimoto neighbours of a query
+tier: easy
+category: similarity-search
+prompt: |
+  Fingerprint every molecule in ml_set.csv as a Morgan bit vector, radius 2, 2048 bits
+  (rdFingerprintGenerator.GetMorganGenerator(radius=2, fpSize=2048), default settings). Using Tanimoto similarity,
+  find the 10 molecules most similar to the query D017 (gefitinib), excluding D017 itself. Rank by similarity
+  (descending); ties (equal after rounding to 6 decimals) are broken by id, ascending.
+  Write answer.json:
+    query_id     (str)     "D017"
+    top10_ids    (list)    ten ids, most similar first
+    similarities (object)  id -> Tanimoto similarity for those ten
+inputs:
+- data/ml_set.csv
+answer_file: answer.json
+gold: gold/p16_tanimoto_top10.json
+scoring:
+- key: query_id
+  mode: exact
+- key: top10_ids
+  mode: ordered_list
+- key: similarities
+  mode: dict_number
+  tol_abs: 0.001
