@@ -1,0 +1,21 @@
+id: p09_qed_top5
+family: descriptors
+title: Top five molecules by QED
+tier: medium
+category: drug-likeness
+prompt: |
+  Compute rdkit.Chem.QED.qed (default weights) for every molecule in drugs.csv. Rank by QED, highest first;
+  break ties (equal after rounding to 6 decimals) by canonical SMILES, alphabetically.
+  Write answer.json:
+    top5_ids (list)    the five ids, best first
+    qed      (object)  id -> QED for those five ids
+inputs:
+- data/drugs.csv
+answer_file: answer.json
+gold: gold/p09_qed_top5.json
+scoring:
+- key: top5_ids
+  mode: ordered_list
+- key: qed
+  mode: dict_number
+  tol_abs: 0.001
