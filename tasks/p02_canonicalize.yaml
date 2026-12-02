@@ -1,0 +1,30 @@
+id: p02_canonicalize
+family: parsing
+title: Canonicalize a SMILES list and count collapsed duplicates
+tier: easy
+category: canonicalization
+prompt: |
+  p02_smiles.csv (id, smiles) contains some molecules written more than once with different SMILES strings.
+  Canonicalize each SMILES with RDKit (Chem.MolToSmiles of the parsed molecule, isomeric SMILES, default
+  settings). Two rows are duplicates if their canonical SMILES are identical.
+  Write answer.json:
+    n_input              (int)   number of rows
+    n_unique             (int)   number of distinct canonical SMILES
+    duplicates_collapsed (int)   n_input - n_unique
+    unique_smiles        (list)  the distinct canonical SMILES
+inputs:
+- data/p02_smiles.csv
+answer_file: answer.json
+gold: gold/p02_canonicalize.json
+scoring:
+- key: n_input
+  mode: number
+  tol_abs: 0
+- key: n_unique
+  mode: number
+  tol_abs: 0
+- key: duplicates_collapsed
+  mode: number
+  tol_abs: 0
+- key: unique_smiles
+  mode: smiles_set
