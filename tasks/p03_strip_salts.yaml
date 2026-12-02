@@ -1,0 +1,19 @@
+id: p03_strip_salts
+family: parsing
+title: Strip salts and report the parent
+tier: medium
+category: salt-stripping
+prompt: |
+  p03_salts.csv (id, smiles) lists salts, hydrates, solvates and mixtures. For each row, split the SMILES into
+  fragments and report the parent: the fragment with the most heavy atoms (ties: the fragment whose canonical
+  SMILES sorts first alphabetically). Do NOT neutralize or otherwise change the parent's charges - report the
+  fragment exactly as it is (for example a carboxylate stays a carboxylate).
+  Write answer.json:
+    parents (object)  id -> canonical SMILES of the parent fragment
+inputs:
+- data/p03_salts.csv
+answer_file: answer.json
+gold: gold/p03_strip_salts.json
+scoring:
+- key: parents
+  mode: dict_smiles
