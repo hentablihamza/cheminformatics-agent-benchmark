@@ -1,0 +1,791 @@
+{
+  "agent": "null agent",
+  "run_utc": "2026-12-02T23:28:03Z",
+  "environment": {
+    "python": "3.11.18",
+    "rdkit": "2026.09.3"
+  },
+  "summary": {
+    "tasks": 25,
+    "passed": 0,
+    "mean_score": 0.0,
+    "by_family": {
+      "parsing": {
+        "tasks": 5,
+        "passed": 0,
+        "score": 0.0
+      },
+      "descriptors": {
+        "tasks": 5,
+        "passed": 0,
+        "score": 0.0
+      },
+      "substructure": {
+        "tasks": 5,
+        "passed": 0,
+        "score": 0.0
+      },
+      "similarity": {
+        "tasks": 5,
+        "passed": 0,
+        "score": 0.0
+      },
+      "modelling": {
+        "tasks": 5,
+        "passed": 0,
+        "score": 0.0
+      }
+    },
+    "by_tier": {
+      "easy": {
+        "tasks": 6,
+        "passed": 0,
+        "score": 0.0
+      },
+      "medium": {
+        "tasks": 11,
+        "passed": 0,
+        "score": 0.0
+      },
+      "hard": {
+        "tasks": 8,
+        "passed": 0,
+        "score": 0.0
+      }
+    },
+    "by_category": {
+      "sanitization": {
+        "tasks": 1,
+        "passed": 0,
+        "score": 0.0
+      },
+      "canonicalization": {
+        "tasks": 1,
+        "passed": 0,
+        "score": 0.0
+      },
+      "salt-stripping": {
+        "tasks": 1,
+        "passed": 0,
+        "score": 0.0
+      },
+      "protonation-state": {
+        "tasks": 1,
+        "passed": 0,
+        "score": 0.0
+      },
+      "stereochemistry": {
+        "tasks": 1,
+        "passed": 0,
+        "score": 0.0
+      },
+      "descriptors": {
+        "tasks": 1,
+        "passed": 0,
+        "score": 0.0
+      },
+      "scaffolds": {
+        "tasks": 1,
+        "passed": 0,
+        "score": 0.0
+      },
+      "rotatable-bond-definition": {
+        "tasks": 1,
+        "passed": 0,
+        "score": 0.0
+      },
+      "drug-likeness": {
+        "tasks": 1,
+        "passed": 0,
+        "score": 0.0
+      },
+      "property-filter": {
+        "tasks": 1,
+        "passed": 0,
+        "score": 0.0
+      },
+      "smarts": {
+        "tasks": 1,
+        "passed": 0,
+        "score": 0.0
+      },
+      "pharmacophore": {
+        "tasks": 1,
+        "passed": 0,
+        "score": 0.0
+      },
+      "pains": {
+        "tasks": 1,
+        "passed": 0,
+        "score": 0.0
+      },
+      "mcs": {
+        "tasks": 1,
+        "passed": 0,
+        "score": 0.0
+      },
+      "reactive-groups": {
+        "tasks": 1,
+        "passed": 0,
+        "score": 0.0
+      },
+      "similarity-search": {
+        "tasks": 2,
+        "passed": 0,
+        "score": 0.0
+      },
+      "clustering": {
+        "tasks": 1,
+        "passed": 0,
+        "score": 0.0
+      },
+      "diversity": {
+        "tasks": 1,
+        "passed": 0,
+        "score": 0.0
+      },
+      "matched-pairs": {
+        "tasks": 1,
+        "passed": 0,
+        "score": 0.0
+      },
+      "split-hygiene": {
+        "tasks": 2,
+        "passed": 0,
+        "score": 0.0
+      },
+      "model-evaluation": {
+        "tasks": 1,
+        "passed": 0,
+        "score": 0.0
+      },
+      "enrichment": {
+        "tasks": 1,
+        "passed": 0,
+        "score": 0.0
+      },
+      "leakage": {
+        "tasks": 1,
+        "passed": 0,
+        "score": 0.0
+      }
+    }
+  },
+  "results": [
+    {
+      "id": "p01_sdf_valence",
+      "family": "parsing",
+      "tier": "easy",
+      "category": "sanitization",
+      "seconds": 0.02,
+      "score": 0.0,
+      "passed": false,
+      "fields": {
+        "n_total": {
+          "score": 0.0,
+          "passed": false,
+          "error": "missing key"
+        },
+        "n_failed": {
+          "score": 0.0,
+          "passed": false,
+          "error": "missing key"
+        },
+        "failed_ids": {
+          "score": 0.0,
+          "passed": false,
+          "error": "missing key"
+        }
+      }
+    },
+    {
+      "id": "p02_canonicalize",
+      "family": "parsing",
+      "tier": "easy",
+      "category": "canonicalization",
+      "seconds": 0.02,
+      "score": 0.0,
+      "passed": false,
+      "fields": {
+        "n_input": {
+          "score": 0.0,
+          "passed": false,
+          "error": "missing key"
+        },
+        "n_unique": {
+          "score": 0.0,
+          "passed": false,
+          "error": "missing key"
+        },
+        "duplicates_collapsed": {
+          "score": 0.0,
+          "passed": false,
+          "error": "missing key"
+        },
+        "unique_smiles": {
+          "score": 0.0,
+          "passed": false,
+          "error": "missing key"
+        }
+      }
+    },
+    {
+      "id": "p03_strip_salts",
+      "family": "parsing",
+      "tier": "medium",
+      "category": "salt-stripping",
+      "seconds": 0.02,
+      "score": 0.0,
+      "passed": false,
+      "fields": {
+        "parents": {
+          "score": 0.0,
+          "passed": false,
+          "error": "missing key"
+        }
+      }
+    },
+    {
+      "id": "p04_charge_states",
+      "family": "parsing",
+      "tier": "hard",
+      "category": "protonation-state",
+      "seconds": 0.02,
+      "score": 0.0,
+      "passed": false,
+      "fields": {
+        "standardized": {
+          "score": 0.0,
+          "passed": false,
+          "error": "missing key"
+        }
+      }
+    },
+    {
+      "id": "p05_chiral_flag",
+      "family": "parsing",
+      "tier": "medium",
+      "category": "stereochemistry",
+      "seconds": 0.02,
+      "score": 0.0,
+      "passed": false,
+      "fields": {
+        "n_flagged": {
+          "score": 0.0,
+          "passed": false,
+          "error": "missing key"
+        },
+        "flagged_ids": {
+          "score": 0.0,
+          "passed": false,
+          "error": "missing key"
+        }
+      }
+    },
+    {
+      "id": "p06_lipinski",
+      "family": "descriptors",
+      "tier": "easy",
+      "category": "descriptors",
+      "seconds": 0.02,
+      "score": 0.0,
+      "passed": false,
+      "fields": {
+        "properties": {
+          "score": 0.0,
+          "passed": false,
+          "error": "missing key"
+        },
+        "lipinski_pass_count": {
+          "score": 0.0,
+          "passed": false,
+          "error": "missing key"
+        }
+      }
+    },
+    {
+      "id": "p07_scaffolds",
+      "family": "descriptors",
+      "tier": "medium",
+      "category": "scaffolds",
+      "seconds": 0.02,
+      "score": 0.0,
+      "passed": false,
+      "fields": {
+        "n_scaffolds": {
+          "score": 0.0,
+          "passed": false,
+          "error": "missing key"
+        },
+        "n_acyclic": {
+          "score": 0.0,
+          "passed": false,
+          "error": "missing key"
+        },
+        "n_generic_scaffolds": {
+          "score": 0.0,
+          "passed": false,
+          "error": "missing key"
+        },
+        "most_common_scaffold": {
+          "score": 0.0,
+          "passed": false,
+          "error": "missing key"
+        },
+        "most_common_count": {
+          "score": 0.0,
+          "passed": false,
+          "error": "missing key"
+        }
+      }
+    },
+    {
+      "id": "p08_rotatable_bonds",
+      "family": "descriptors",
+      "tier": "medium",
+      "category": "rotatable-bond-definition",
+      "seconds": 0.02,
+      "score": 0.0,
+      "passed": false,
+      "fields": {
+        "rotatable_bonds": {
+          "score": 0.0,
+          "passed": false,
+          "error": "missing key"
+        },
+        "total": {
+          "score": 0.0,
+          "passed": false,
+          "error": "missing key"
+        }
+      }
+    },
+    {
+      "id": "p09_qed_top5",
+      "family": "descriptors",
+      "tier": "medium",
+      "category": "drug-likeness",
+      "seconds": 0.02,
+      "score": 0.0,
+      "passed": false,
+      "fields": {
+        "top5_ids": {
+          "score": 0.0,
+          "passed": false,
+          "error": "missing key"
+        },
+        "qed": {
+          "score": 0.0,
+          "passed": false,
+          "error": "missing key"
+        }
+      }
+    },
+    {
+      "id": "p10_property_box",
+      "family": "descriptors",
+      "tier": "medium",
+      "category": "property-filter",
+      "seconds": 0.02,
+      "score": 0.0,
+      "passed": false,
+      "fields": {
+        "n_outside": {
+          "score": 0.0,
+          "passed": false,
+          "error": "missing key"
+        },
+        "outside_ids": {
+          "score": 0.0,
+          "passed": false,
+          "error": "missing key"
+        },
+        "violations": {
+          "score": 0.0,
+          "passed": false,
+          "error": "missing key"
+        }
+      }
+    },
+    {
+      "id": "p11_smarts_match",
+      "family": "substructure",
+      "tier": "easy",
+      "category": "smarts",
+      "seconds": 0.02,
+      "score": 0.0,
+      "passed": false,
+      "fields": {
+        "n_matches": {
+          "score": 0.0,
+          "passed": false,
+          "error": "missing key"
+        },
+        "matching_ids": {
+          "score": 0.0,
+          "passed": false,
+          "error": "missing key"
+        }
+      }
+    },
+    {
+      "id": "p12_pharmacophore",
+      "family": "substructure",
+      "tier": "medium",
+      "category": "pharmacophore",
+      "seconds": 0.02,
+      "score": 0.0,
+      "passed": false,
+      "fields": {
+        "feature_counts": {
+          "score": 0.0,
+          "passed": false,
+          "error": "missing key"
+        }
+      }
+    },
+    {
+      "id": "p13_pains",
+      "family": "substructure",
+      "tier": "hard",
+      "category": "pains",
+      "seconds": 0.02,
+      "score": 0.0,
+      "passed": false,
+      "fields": {
+        "n_flagged": {
+          "score": 0.0,
+          "passed": false,
+          "error": "missing key"
+        },
+        "flagged_ids": {
+          "score": 0.0,
+          "passed": false,
+          "error": "missing key"
+        },
+        "hits": {
+          "score": 0.0,
+          "passed": false,
+          "error": "missing key"
+        },
+        "subfamily_counts": {
+          "score": 0.0,
+          "passed": false,
+          "error": "missing key"
+        }
+      }
+    },
+    {
+      "id": "p14_mcs",
+      "family": "substructure",
+      "tier": "hard",
+      "category": "mcs",
+      "seconds": 0.02,
+      "score": 0.0,
+      "passed": false,
+      "fields": {
+        "n_molecules": {
+          "score": 0.0,
+          "passed": false,
+          "error": "missing key"
+        },
+        "mcs_atoms": {
+          "score": 0.0,
+          "passed": false,
+          "error": "missing key"
+        },
+        "mcs_bonds": {
+          "score": 0.0,
+          "passed": false,
+          "error": "missing key"
+        }
+      }
+    },
+    {
+      "id": "p15_reactive_groups",
+      "family": "substructure",
+      "tier": "medium",
+      "category": "reactive-groups",
+      "seconds": 0.02,
+      "score": 0.0,
+      "passed": false,
+      "fields": {
+        "groups": {
+          "score": 0.0,
+          "passed": false,
+          "error": "missing key"
+        }
+      }
+    },
+    {
+      "id": "p16_tanimoto_top10",
+      "family": "similarity",
+      "tier": "easy",
+      "category": "similarity-search",
+      "seconds": 0.02,
+      "score": 0.0,
+      "passed": false,
+      "fields": {
+        "query_id": {
+          "score": 0.0,
+          "passed": false,
+          "error": "missing key"
+        },
+        "top10_ids": {
+          "score": 0.0,
+          "passed": false,
+          "error": "missing key"
+        },
+        "similarities": {
+          "score": 0.0,
+          "passed": false,
+          "error": "missing key"
+        }
+      }
+    },
+    {
+      "id": "p17_butina_clusters",
+      "family": "similarity",
+      "tier": "medium",
+      "category": "clustering",
+      "seconds": 0.02,
+      "score": 0.0,
+      "passed": false,
+      "fields": {
+        "n_molecules": {
+          "score": 0.0,
+          "passed": false,
+          "error": "missing key"
+        },
+        "n_clusters": {
+          "score": 0.0,
+          "passed": false,
+          "error": "missing key"
+        },
+        "n_singletons": {
+          "score": 0.0,
+          "passed": false,
+          "error": "missing key"
+        },
+        "largest_cluster_size": {
+          "score": 0.0,
+          "passed": false,
+          "error": "missing key"
+        }
+      }
+    },
+    {
+      "id": "p18_nearest_neighbour",
+      "family": "similarity",
+      "tier": "medium",
+      "category": "similarity-search",
+      "seconds": 0.03,
+      "score": 0.0,
+      "passed": false,
+      "fields": {
+        "nearest_id": {
+          "score": 0.0,
+          "passed": false,
+          "error": "missing key"
+        },
+        "similarity": {
+          "score": 0.0,
+          "passed": false,
+          "error": "missing key"
+        }
+      }
+    },
+    {
+      "id": "p19_intra_diversity",
+      "family": "similarity",
+      "tier": "easy",
+      "category": "diversity",
+      "seconds": 0.05,
+      "score": 0.0,
+      "passed": false,
+      "fields": {
+        "diversity_A": {
+          "score": 0.0,
+          "passed": false,
+          "error": "missing key"
+        },
+        "diversity_B": {
+          "score": 0.0,
+          "passed": false,
+          "error": "missing key"
+        },
+        "more_diverse_set": {
+          "score": 0.0,
+          "passed": false,
+          "error": "missing key"
+        }
+      }
+    },
+    {
+      "id": "p20_matched_pairs",
+      "family": "similarity",
+      "tier": "hard",
+      "category": "matched-pairs",
+      "seconds": 0.04,
+      "score": 0.0,
+      "passed": false,
+      "fields": {
+        "n_pairs": {
+          "score": 0.0,
+          "passed": false,
+          "error": "missing key"
+        },
+        "pairs": {
+          "score": 0.0,
+          "passed": false,
+          "error": "missing key"
+        }
+      }
+    },
+    {
+      "id": "p21_scaffold_split",
+      "family": "modelling",
+      "tier": "hard",
+      "category": "split-hygiene",
+      "seconds": 0.04,
+      "score": 0.0,
+      "passed": false,
+      "fields": {
+        "n_train": {
+          "score": 0.0,
+          "passed": false,
+          "error": "missing key"
+        },
+        "n_test": {
+          "score": 0.0,
+          "passed": false,
+          "error": "missing key"
+        },
+        "test_ids": {
+          "score": 0.0,
+          "passed": false,
+          "error": "missing key"
+        },
+        "n_scaffolds_total": {
+          "score": 0.0,
+          "passed": false,
+          "error": "missing key"
+        },
+        "scaffold_overlap_scaffold_split": {
+          "score": 0.0,
+          "passed": false,
+          "error": "missing key"
+        },
+        "scaffold_overlap_given_split": {
+          "score": 0.0,
+          "passed": false,
+          "error": "missing key"
+        }
+      }
+    },
+    {
+      "id": "p22_scaffold_auc",
+      "family": "modelling",
+      "tier": "hard",
+      "category": "model-evaluation",
+      "seconds": 0.04,
+      "score": 0.0,
+      "passed": false,
+      "fields": {
+        "n_train": {
+          "score": 0.0,
+          "passed": false,
+          "error": "missing key"
+        },
+        "n_test": {
+          "score": 0.0,
+          "passed": false,
+          "error": "missing key"
+        },
+        "test_auc": {
+          "score": 0.0,
+          "passed": false,
+          "error": "missing key"
+        }
+      }
+    },
+    {
+      "id": "p23_enrichment_factor",
+      "family": "modelling",
+      "tier": "medium",
+      "category": "enrichment",
+      "seconds": 0.04,
+      "score": 0.0,
+      "passed": false,
+      "fields": {
+        "n_top": {
+          "score": 0.0,
+          "passed": false,
+          "error": "missing key"
+        },
+        "hits_in_top": {
+          "score": 0.0,
+          "passed": false,
+          "error": "missing key"
+        },
+        "ef1": {
+          "score": 0.0,
+          "passed": false,
+          "error": "missing key"
+        }
+      }
+    },
+    {
+      "id": "p24_random_vs_scaffold",
+      "family": "modelling",
+      "tier": "hard",
+      "category": "split-hygiene",
+      "seconds": 0.04,
+      "score": 0.0,
+      "passed": false,
+      "fields": {
+        "auc_random": {
+          "score": 0.0,
+          "passed": false,
+          "error": "missing key"
+        },
+        "auc_scaffold": {
+          "score": 0.0,
+          "passed": false,
+          "error": "missing key"
+        },
+        "inflation": {
+          "score": 0.0,
+          "passed": false,
+          "error": "missing key"
+        }
+      }
+    },
+    {
+      "id": "p25_label_leakage",
+      "family": "modelling",
+      "tier": "hard",
+      "category": "leakage",
+      "seconds": 0.04,
+      "score": 0.0,
+      "passed": false,
+      "fields": {
+        "duplicate_pairs": {
+          "score": 0.0,
+          "passed": false,
+          "error": "missing key"
+        },
+        "n_test_rows_leaked": {
+          "score": 0.0,
+          "passed": false,
+          "error": "missing key"
+        },
+        "leaky_columns": {
+          "score": 0.0,
+          "passed": false,
+          "error": "missing key"
+        }
+      }
+    }
+  ]
+}
