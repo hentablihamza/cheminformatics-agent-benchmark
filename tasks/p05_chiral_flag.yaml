@@ -1,0 +1,25 @@
+id: p05_chiral_flag
+family: parsing
+title: Flag chiral entries with no explicit stereocentre
+tier: medium
+category: stereochemistry
+prompt: |
+  p05_chiral.csv (id, smiles, chiral_flag) is a registration table. An entry must be flagged if chiral_flag == 1
+  but its SMILES has no explicitly specified stereocentre, i.e.
+  rdkit.Chem.FindMolChiralCenters(mol, includeUnassigned=False, useLegacyImplementation=False) is empty
+  (molecules with at least one specified centre are NOT flagged, even if other centres are unspecified;
+  double-bond stereo does not count as a stereocentre).
+  Write answer.json:
+    n_flagged   (int)   number of flagged entries
+    flagged_ids (list)  ids of the flagged entries
+inputs:
+- data/p05_chiral.csv
+answer_file: answer.json
+gold: gold/p05_chiral_flag.json
+scoring:
+- key: n_flagged
+  mode: number
+  tol_abs: 0
+- key: flagged_ids
+  mode: id_set
+  metric: exact
