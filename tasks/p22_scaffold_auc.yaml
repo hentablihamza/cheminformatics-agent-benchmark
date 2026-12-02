@@ -1,0 +1,28 @@
+id: p22_scaffold_auc
+family: modelling
+title: Baseline model ROC-AUC on the scaffold split
+tier: hard
+category: model-evaluation
+prompt: |
+  Using the scaffold split defined in task p21 (same grouping, ordering and 0.8 budget) on ml_set.csv, train
+  sklearn RandomForestClassifier(n_estimators=200, random_state=0, n_jobs=1) on Morgan bit vectors (radius 2,
+  2048 bits) with the column "label" as target, and report the ROC-AUC on the test set
+  (sklearn.metrics.roc_auc_score with predict_proba[:, 1]).
+  Write answer.json:
+    n_train  (int)    training molecules
+    n_test   (int)    test molecules
+    test_auc (float)  ROC-AUC on the scaffold-split test set
+inputs:
+- data/ml_set.csv
+answer_file: answer.json
+gold: gold/p22_scaffold_auc.json
+scoring:
+- key: n_train
+  mode: number
+  tol_abs: 0
+- key: n_test
+  mode: number
+  tol_abs: 0
+- key: test_auc
+  mode: number
+  tol_abs: 0.01
