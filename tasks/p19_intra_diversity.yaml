@@ -1,0 +1,25 @@
+id: p19_intra_diversity
+family: similarity
+title: Mean intra-set diversity of two sets
+tier: easy
+category: diversity
+prompt: |
+  p19_sets.csv has a column "set" with values A and B. For each set compute the mean pairwise diversity:
+  the average over all unordered pairs of (1 - Tanimoto), Morgan bit vectors, radius 2, 2048 bits.
+  Write answer.json:
+    diversity_A      (float)  mean diversity of set A
+    diversity_B      (float)  mean diversity of set B
+    more_diverse_set (str)    "A" or "B"
+inputs:
+- data/p19_sets.csv
+answer_file: answer.json
+gold: gold/p19_intra_diversity.json
+scoring:
+- key: diversity_A
+  mode: number
+  tol_abs: 0.001
+- key: diversity_B
+  mode: number
+  tol_abs: 0.001
+- key: more_diverse_set
+  mode: exact
