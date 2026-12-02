@@ -1,0 +1,63 @@
+{
+  "flagged_ids": [
+    "P01",
+    "P02",
+    "P03",
+    "P05",
+    "P06",
+    "P08",
+    "P09",
+    "P10",
+    "P11",
+    "P12",
+    "P14"
+  ],
+  "hits": {
+    "P01": [
+      "ene_rhod_A(235)"
+    ],
+    "P02": [
+      "quinone_A(370)"
+    ],
+    "P03": [
+      "azo_A(324)"
+    ],
+    "P05": [
+      "catechol_A(92)"
+    ],
+    "P06": [
+      "hzone_phenol_A(479)"
+    ],
+    "P08": [
+      "thiophene_amino_Aa(45)"
+    ],
+    "P09": [
+      "quinone_A(370)"
+    ],
+    "P10": [
+      "mannich_A(296)"
+    ],
+    "P11": [
+      "anil_di_alk_B(251)",
+      "ene_rhod_A(235)"
+    ],
+    "P12": [
+      "ene_six_het_A(483)"
+    ],
+    "P14": [
+      "catechol_A(92)"
+    ]
+  },
+  "n_flagged": 11,
+  "subfamily_counts": {
+    "anil_di_alk_B(251)": 1,
+    "azo_A(324)": 1,
+    "catechol_A(92)": 2,
+    "ene_rhod_A(235)": 2,
+    "ene_six_het_A(483)": 1,
+    "hzone_phenol_A(479)": 1,
+    "mannich_A(296)": 1,
+    "quinone_A(370)": 2,
+    "thiophene_amino_Aa(45)": 1
+  }
+}
