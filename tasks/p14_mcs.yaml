@@ -1,0 +1,27 @@
+id: p14_mcs
+family: substructure
+title: Largest common substructure of a cluster
+tier: hard
+category: mcs
+prompt: |
+  Compute the maximum common substructure of ALL molecules in p14_cluster.csv with rdkit.Chem.rdFMCS.FindMCS using
+  exactly: atomCompare=CompareElements, bondCompare=CompareOrder, ringMatchesRingOnly=True,
+  completeRingsOnly=True, timeout=10 (seconds). Hydrogens are implicit.
+  Write answer.json:
+    n_molecules (int)  number of molecules in the cluster
+    mcs_atoms   (int)  number of atoms in the MCS
+    mcs_bonds   (int)  number of bonds in the MCS
+inputs:
+- data/p14_cluster.csv
+answer_file: answer.json
+gold: gold/p14_mcs.json
+scoring:
+- key: n_molecules
+  mode: number
+  tol_abs: 0
+- key: mcs_atoms
+  mode: number
+  tol_abs: 0
+- key: mcs_bonds
+  mode: number
+  tol_abs: 0
