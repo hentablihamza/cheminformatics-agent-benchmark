@@ -1,0 +1,29 @@
+id: p25_label_leakage
+family: modelling
+title: Detect label leakage in a supplied dataset
+tier: hard
+category: leakage
+prompt: |
+  p25_leak.csv (id, smiles, split, label, mol_weight, measured_flag, batch_no) is a supplied train/test table.
+  Audit it for two kinds of leakage:
+    1. Duplicate structures across splits: a train row and a test row with the same canonical (isomeric) SMILES,
+       even if the SMILES strings differ. Report each train/test combination as [train_id, test_id].
+    2. Trivially predictive columns: a feature column among mol_weight, measured_flag and batch_no whose
+       single-feature ROC-AUC against "label" (sklearn roc_auc_score on all rows) is >= 0.95 or <= 0.05.
+  Write answer.json:
+    duplicate_pairs    (list)  [[train_id, test_id], ...]
+    n_test_rows_leaked (int)   distinct test rows that duplicate a training structure
+    leaky_columns      (list)  names of the trivially predictive columns
+inputs:
+- data/p25_leak.csv
+answer_file: answer.json
+gold: gold/p25_label_leakage.json
+scoring:
+- key: duplicate_pairs
+  mode: pair_set
+- key: n_test_rows_leaked
+  mode: number
+  tol_abs: 0
+- key: leaky_columns
+  mode: id_set
+  metric: exact
