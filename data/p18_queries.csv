@@ -1,0 +1,13 @@
+id,smiles
+Q01,CCOC(=O)c1ccc(N)cc1C
+Q02,COC(=O)C(C)c1ccc(CC(C)C)cc1
+Q03,COc1ccc(NC(C)=O)cc1
+Q04,CCn1c(=O)c2c(ncn2C)n(C)c1=O
+Q05,COc1ccc2cc(CC(=O)O)ccc2c1
+Q06,Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1
+Q07,CC(C)NCC(O)COc1ccc(CC(=O)O)cc1
+Q08,CN1C(=O)CN=C(c2ccccc2)c2cc(F)ccc21
+Q09,CN(C)CCCN1c2ccccc2Sc2ccccc21
+Q10,COCCOc1cc2c(Nc3cccc(Cl)c3)ncnc2cc1OC
+Q11,COc1ccc(CCN)cc1O
+Q12,CCN(CC)CC(=O)Nc1ccccc1
