@@ -1,0 +1,508 @@
+{
+  "feature_counts": {
+    "D001": {
+      "Acceptor": 4,
+      "Aromatic": 1,
+      "Donor": 1,
+      "Hydrophobe": 1,
+      "NegIonizable": 1,
+      "PosIonizable": 0
+    },
+    "D002": {
+      "Acceptor": 2,
+      "Aromatic": 1,
+      "Donor": 1,
+      "Hydrophobe": 5,
+      "NegIonizable": 1,
+      "PosIonizable": 0
+    },
+    "D003": {
+      "Acceptor": 2,
+      "Aromatic": 1,
+      "Donor": 2,
+      "Hydrophobe": 0,
+      "NegIonizable": 0,
+      "PosIonizable": 0
+    },
+    "D004": {
+      "Acceptor": 3,
+      "Aromatic": 2,
+      "Donor": 0,
+      "Hydrophobe": 0,
+      "NegIonizable": 0,
+      "PosIonizable": 1
+    },
+    "D005": {
+      "Acceptor": 3,
+      "Aromatic": 2,
+      "Donor": 1,
+      "Hydrophobe": 4,
+      "NegIonizable": 1,
+      "PosIonizable": 0
+    },
+    "D006": {
+      "Acceptor": 2,
+      "Aromatic": 2,
+      "Donor": 2,
+      "Hydrophobe": 4,
+      "NegIonizable": 1,
+      "PosIonizable": 0
+    },
+    "D007": {
+      "Acceptor": 3,
+      "Aromatic": 3,
+      "Donor": 1,
+      "Hydrophobe": 3,
+      "NegIonizable": 0,
+      "PosIonizable": 0
+    },
+    "D008": {
+      "Acceptor": 0,
+      "Aromatic": 0,
+      "Donor": 4,
+      "Hydrophobe": 0,
+      "NegIonizable": 0,
+      "PosIonizable": 2
+    },
+    "D009": {
+      "Acceptor": 3,
+      "Aromatic": 1,
+      "Donor": 3,
+      "Hydrophobe": 2,
+      "NegIonizable": 0,
+      "PosIonizable": 1
+    },
+    "D010": {
+      "Acceptor": 2,
+      "Aromatic": 2,
+      "Donor": 2,
+      "Hydrophobe": 2,
+      "NegIonizable": 0,
+      "PosIonizable": 1
+    },
+    "D011": {
+      "Acceptor": 3,
+      "Aromatic": 1,
+      "Donor": 2,
+      "Hydrophobe": 2,
+      "NegIonizable": 0,
+      "PosIonizable": 1
+    },
+    "D012": {
+      "Acceptor": 2,
+      "Aromatic": 2,
+      "Donor": 0,
+      "Hydrophobe": 3,
+      "NegIonizable": 0,
+      "PosIonizable": 0
+    },
+    "D013": {
+      "Acceptor": 1,
+      "Aromatic": 2,
+      "Donor": 1,
+      "Hydrophobe": 3,
+      "NegIonizable": 0,
+      "PosIonizable": 1
+    },
+    "D014": {
+      "Acceptor": 0,
+      "Aromatic": 2,
+      "Donor": 1,
+      "Hydrophobe": 6,
+      "NegIonizable": 0,
+      "PosIonizable": 1
+    },
+    "D015": {
+      "Acceptor": 4,
+      "Aromatic": 4,
+      "Donor": 4,
+      "Hydrophobe": 4,
+      "NegIonizable": 0,
+      "PosIonizable": 2
+    },
+    "D016": {
+      "Acceptor": 6,
+      "Aromatic": 3,
+      "Donor": 1,
+      "Hydrophobe": 3,
+      "NegIonizable": 0,
+      "PosIonizable": 0
+    },
+    "D017": {
+      "Acceptor": 6,
+      "Aromatic": 3,
+      "Donor": 2,
+      "Hydrophobe": 3,
+      "NegIonizable": 0,
+      "PosIonizable": 1
+    },
+    "D018": {
+      "Acceptor": 6,
+      "Aromatic": 3,
+      "Donor": 3,
+      "Hydrophobe": 4,
+      "NegIonizable": 0,
+      "PosIonizable": 1
+    },
+    "D019": {
+      "Acceptor": 6,
+      "Aromatic": 4,
+      "Donor": 4,
+      "Hydrophobe": 8,
+      "NegIonizable": 1,
+      "PosIonizable": 0
+    },
+    "D020": {
+      "Acceptor": 3,
+      "Aromatic": 3,
+      "Donor": 1,
+      "Hydrophobe": 5,
+      "NegIonizable": 0,
+      "PosIonizable": 0
+    },
+    "D021": {
+      "Acceptor": 3,
+      "Aromatic": 2,
+      "Donor": 1,
+      "Hydrophobe": 6,
+      "NegIonizable": 0,
+      "PosIonizable": 0
+    },
+    "D022": {
+      "Acceptor": 3,
+      "Aromatic": 2,
+      "Donor": 3,
+      "Hydrophobe": 3,
+      "NegIonizable": 1,
+      "PosIonizable": 2
+    },
+    "D023": {
+      "Acceptor": 0,
+      "Aromatic": 1,
+      "Donor": 3,
+      "Hydrophobe": 2,
+      "NegIonizable": 0,
+      "PosIonizable": 1
+    },
+    "D024": {
+      "Acceptor": 5,
+      "Aromatic": 3,
+      "Donor": 2,
+      "Hydrophobe": 3,
+      "NegIonizable": 0,
+      "PosIonizable": 1
+    },
+    "D025": {
+      "Acceptor": 3,
+      "Aromatic": 0,
+      "Donor": 3,
+      "Hydrophobe": 2,
+      "NegIonizable": 1,
+      "PosIonizable": 0
+    },
+    "D026": {
+      "Acceptor": 5,
+      "Aromatic": 1,
+      "Donor": 5,
+      "Hydrophobe": 6,
+      "NegIonizable": 2,
+      "PosIonizable": 2
+    },
+    "D027": {
+      "Acceptor": 5,
+      "Aromatic": 1,
+      "Donor": 2,
+      "Hydrophobe": 5,
+      "NegIonizable": 0,
+      "PosIonizable": 1
+    },
+    "D028": {
+      "Acceptor": 4,
+      "Aromatic": 1,
+      "Donor": 1,
+      "Hydrophobe": 4,
+      "NegIonizable": 0,
+      "PosIonizable": 0
+    },
+    "D029": {
+      "Acceptor": 4,
+      "Aromatic": 2,
+      "Donor": 3,
+      "Hydrophobe": 3,
+      "NegIonizable": 1,
+      "PosIonizable": 0
+    },
+    "D030": {
+      "Acceptor": 4,
+      "Aromatic": 1,
+      "Donor": 3,
+      "Hydrophobe": 3,
+      "NegIonizable": 0,
+      "PosIonizable": 0
+    },
+    "D031": {
+      "Acceptor": 3,
+      "Aromatic": 1,
+      "Donor": 3,
+      "Hydrophobe": 4,
+      "NegIonizable": 0,
+      "PosIonizable": 1
+    },
+    "D032": {
+      "Acceptor": 4,
+      "Aromatic": 1,
+      "Donor": 3,
+      "Hydrophobe": 3,
+      "NegIonizable": 1,
+      "PosIonizable": 0
+    },
+    "D033": {
+      "Acceptor": 5,
+      "Aromatic": 2,
+      "Donor": 2,
+      "Hydrophobe": 2,
+      "NegIonizable": 1,
+      "PosIonizable": 1
+    },
+    "D034": {
+      "Acceptor": 3,
+      "Aromatic": 2,
+      "Donor": 2,
+      "Hydrophobe": 1,
+      "NegIonizable": 0,
+      "PosIonizable": 0
+    },
+    "D035": {
+      "Acceptor": 5,
+      "Aromatic": 2,
+      "Donor": 2,
+      "Hydrophobe": 3,
+      "NegIonizable": 0,
+      "PosIonizable": 0
+    },
+    "D036": {
+      "Acceptor": 7,
+      "Aromatic": 3,
+      "Donor": 1,
+      "Hydrophobe": 1,
+      "NegIonizable": 0,
+      "PosIonizable": 0
+    },
+    "D037": {
+      "Acceptor": 5,
+      "Aromatic": 2,
+      "Donor": 4,
+      "Hydrophobe": 0,
+      "NegIonizable": 0,
+      "PosIonizable": 1
+    },
+    "D038": {
+      "Acceptor": 4,
+      "Aromatic": 0,
+      "Donor": 2,
+      "Hydrophobe": 3,
+      "NegIonizable": 0,
+      "PosIonizable": 1
+    },
+    "D039": {
+      "Acceptor": 1,
+      "Aromatic": 3,
+      "Donor": 1,
+      "Hydrophobe": 6,
+      "NegIonizable": 0,
+      "PosIonizable": 1
+    },
+    "D040": {
+      "Acceptor": 3,
+      "Aromatic": 2,
+      "Donor": 2,
+      "Hydrophobe": 5,
+      "NegIonizable": 0,
+      "PosIonizable": 1
+    },
+    "D041": {
+      "Acceptor": 1,
+      "Aromatic": 2,
+      "Donor": 1,
+      "Hydrophobe": 4,
+      "NegIonizable": 0,
+      "PosIonizable": 1
+    },
+    "D042": {
+      "Acceptor": 0,
+      "Aromatic": 2,
+      "Donor": 1,
+      "Hydrophobe": 7,
+      "NegIonizable": 0,
+      "PosIonizable": 1
+    },
+    "D043": {
+      "Acceptor": 1,
+      "Aromatic": 2,
+      "Donor": 1,
+      "Hydrophobe": 3,
+      "NegIonizable": 0,
+      "PosIonizable": 1
+    },
+    "D044": {
+      "Acceptor": 1,
+      "Aromatic": 1,
+      "Donor": 2,
+      "Hydrophobe": 2,
+      "NegIonizable": 0,
+      "PosIonizable": 1
+    },
+    "D045": {
+      "Acceptor": 2,
+      "Aromatic": 1,
+      "Donor": 1,
+      "Hydrophobe": 1,
+      "NegIonizable": 0,
+      "PosIonizable": 0
+    },
+    "D046": {
+      "Acceptor": 1,
+      "Aromatic": 1,
+      "Donor": 1,
+      "Hydrophobe": 1,
+      "NegIonizable": 0,
+      "PosIonizable": 1
+    },
+    "D047": {
+      "Acceptor": 2,
+      "Aromatic": 1,
+      "Donor": 3,
+      "Hydrophobe": 2,
+      "NegIonizable": 0,
+      "PosIonizable": 1
+    },
+    "D048": {
+      "Acceptor": 1,
+      "Aromatic": 2,
+      "Donor": 3,
+      "Hydrophobe": 3,
+      "NegIonizable": 0,
+      "PosIonizable": 1
+    },
+    "D049": {
+      "Acceptor": 2,
+      "Aromatic": 2,
+      "Donor": 3,
+      "Hydrophobe": 3,
+      "NegIonizable": 1,
+      "PosIonizable": 1
+    },
+    "D050": {
+      "Acceptor": 6,
+      "Aromatic": 0,
+      "Donor": 5,
+      "Hydrophobe": 0,
+      "NegIonizable": 0,
+      "PosIonizable": 0
+    },
+    "D051": {
+      "Acceptor": 3,
+      "Aromatic": 2,
+      "Donor": 1,
+      "Hydrophobe": 4,
+      "NegIonizable": 1,
+      "PosIonizable": 0
+    },
+    "D052": {
+      "Acceptor": 4,
+      "Aromatic": 3,
+      "Donor": 1,
+      "Hydrophobe": 5,
+      "NegIonizable": 1,
+      "PosIonizable": 0
+    },
+    "D053": {
+      "Acceptor": 4,
+      "Aromatic": 3,
+      "Donor": 3,
+      "Hydrophobe": 2,
+      "NegIonizable": 0,
+      "PosIonizable": 0
+    },
+    "D054": {
+      "Acceptor": 3,
+      "Aromatic": 1,
+      "Donor": 2,
+      "Hydrophobe": 4,
+      "NegIonizable": 0,
+      "PosIonizable": 0
+    },
+    "D055": {
+      "Acceptor": 2,
+      "Aromatic": 3,
+      "Donor": 0,
+      "Hydrophobe": 3,
+      "NegIonizable": 0,
+      "PosIonizable": 1
+    },
+    "D056": {
+      "Acceptor": 2,
+      "Aromatic": 2,
+      "Donor": 1,
+      "Hydrophobe": 4,
+      "NegIonizable": 0,
+      "PosIonizable": 1
+    },
+    "D057": {
+      "Acceptor": 2,
+      "Aromatic": 3,
+      "Donor": 1,
+      "Hydrophobe": 4,
+      "NegIonizable": 0,
+      "PosIonizable": 1
+    },
+    "D058": {
+      "Acceptor": 3,
+      "Aromatic": 2,
+      "Donor": 1,
+      "Hydrophobe": 6,
+      "NegIonizable": 0,
+      "PosIonizable": 1
+    },
+    "D059": {
+      "Acceptor": 3,
+      "Aromatic": 1,
+      "Donor": 2,
+      "Hydrophobe": 1,
+      "NegIonizable": 1,
+      "PosIonizable": 0
+    },
+    "D060": {
+      "Acceptor": 2,
+      "Aromatic": 1,
+      "Donor": 1,
+      "Hydrophobe": 1,
+      "NegIonizable": 0,
+      "PosIonizable": 0
+    },
+    "D061": {
+      "Acceptor": 2,
+      "Aromatic": 2,
+      "Donor": 2,
+      "Hydrophobe": 2,
+      "NegIonizable": 0,
+      "PosIonizable": 0
+    },
+    "D062": {
+      "Acceptor": 3,
+      "Aromatic": 2,
+      "Donor": 2,
+      "Hydrophobe": 0,
+      "NegIonizable": 0,
+      "PosIonizable": 1
+    },
+    "D063": {
+      "Acceptor": 4,
+      "Aromatic": 1,
+      "Donor": 3,
+      "Hydrophobe": 2,
+      "NegIonizable": 0,
+      "PosIonizable": 0
+    }
+  }
+}
