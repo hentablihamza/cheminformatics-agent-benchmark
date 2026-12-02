@@ -1,0 +1,27 @@
+id: p20_matched_pairs
+family: similarity
+title: Detect analogue pairs differing by one substituent
+tier: hard
+category: matched-pairs
+prompt: |
+  Find all pairs of molecules in p20_series.csv that differ by exactly one substituent, defined by a single-cut rule:
+    - Cut ONE acyclic single bond (not to hydrogen), e.g. with Chem.FragmentOnBonds(mol, [bond_idx],
+      addDummies=True, dummyLabels=[(1, 1)]). The cut must give exactly two fragments.
+    - The larger fragment (more heavy atoms; ties: alphabetically first SMILES) is the CONSTANT part and must
+      contain at least one ring. The smaller fragment is the VARIABLE part and must have 1 to 8 heavy atoms
+      (not counting the dummy atom).
+    - Two different molecules form a pair if, for some cut each, their constant parts are identical (canonical
+      SMILES including the labelled dummy atom) and their variable parts are different.
+  Write answer.json:
+    n_pairs (int)   number of unordered pairs
+    pairs   (list)  list of [id_a, id_b] (order within a pair does not matter)
+inputs:
+- data/p20_series.csv
+answer_file: answer.json
+gold: gold/p20_matched_pairs.json
+scoring:
+- key: n_pairs
+  mode: number
+  tol_abs: 0
+- key: pairs
+  mode: pair_set
