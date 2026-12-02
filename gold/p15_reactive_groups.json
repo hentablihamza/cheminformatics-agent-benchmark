@@ -1,0 +1,28 @@
+{
+  "groups": {
+    "acyl_halide": [
+      "R05",
+      "R06"
+    ],
+    "aldehyde": [
+      "R04",
+      "R11"
+    ],
+    "epoxide": [
+      "R07",
+      "R08"
+    ],
+    "isothiocyanate": [
+      "R09",
+      "R10"
+    ],
+    "michael_acceptor": [
+      "R01",
+      "R02",
+      "R03",
+      "R12",
+      "R39",
+      "R40"
+    ]
+  }
+}
