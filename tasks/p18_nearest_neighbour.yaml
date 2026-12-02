@@ -1,0 +1,23 @@
+id: p18_nearest_neighbour
+family: similarity
+title: Nearest neighbour per query in a reference set
+tier: medium
+category: similarity-search
+prompt: |
+  For each query molecule in p18_queries.csv find its nearest neighbour in the reference set drugs.csv:
+  highest Tanimoto similarity between Morgan bit vectors (radius 2, 2048 bits). Ties (equal after rounding to
+  6 decimals) are broken by reference id, ascending.
+  Write answer.json:
+    nearest_id (object)  query id -> reference id
+    similarity (object)  query id -> Tanimoto similarity to that reference molecule
+inputs:
+- data/p18_queries.csv
+- data/drugs.csv
+answer_file: answer.json
+gold: gold/p18_nearest_neighbour.json
+scoring:
+- key: nearest_id
+  mode: dict_exact
+- key: similarity
+  mode: dict_number
+  tol_abs: 0.001
