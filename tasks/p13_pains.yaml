@@ -1,0 +1,30 @@
+id: p13_pains
+family: substructure
+title: PAINS filter with hits by subfamily
+tier: hard
+category: pains
+prompt: |
+  Screen p13_pains_set.csv with the RDKit FilterCatalog containing PAINS A, B and C
+  (FilterCatalogParams.FilterCatalogs.PAINS). A molecule is flagged if any entry matches. The subfamily of
+  a hit is the catalog entry description exactly as RDKit reports it (for example "ene_rhod_A(235)").
+  Write answer.json:
+    n_flagged        (int)     number of flagged molecules
+    flagged_ids      (list)    their ids
+    hits             (object)  id -> sorted list of distinct subfamily descriptions (flagged molecules only)
+    subfamily_counts (object)  subfamily description -> number of flagged molecules matching it
+inputs:
+- data/p13_pains_set.csv
+answer_file: answer.json
+gold: gold/p13_pains.json
+scoring:
+- key: n_flagged
+  mode: number
+  tol_abs: 0
+- key: flagged_ids
+  mode: id_set
+  metric: exact
+- key: hits
+  mode: dict_set
+- key: subfamily_counts
+  mode: dict_number
+  tol_abs: 0
