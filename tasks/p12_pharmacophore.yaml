@@ -1,0 +1,20 @@
+id: p12_pharmacophore
+family: substructure
+title: Pharmacophore feature counts per family
+tier: medium
+category: pharmacophore
+prompt: |
+  For every molecule in drugs.csv count pharmacophore features with the RDKit feature factory built from
+  os.path.join(RDConfig.RDDataDir, "BaseFeatures.fdef") (ChemicalFeatures.BuildFeatureFactory,
+  factory.GetFeaturesForMol, count features by feature.GetFamily()). Report these six families only:
+  Donor, Acceptor, Aromatic, Hydrophobe, PosIonizable, NegIonizable (report 0 when absent).
+  Write answer.json:
+    feature_counts (object)  id -> {"Donor": int, "Acceptor": int, "Aromatic": int, "Hydrophobe": int,
+                                    "PosIonizable": int, "NegIonizable": int}
+inputs:
+- data/drugs.csv
+answer_file: answer.json
+gold: gold/p12_pharmacophore.json
+scoring:
+- key: feature_counts
+  mode: table_number
