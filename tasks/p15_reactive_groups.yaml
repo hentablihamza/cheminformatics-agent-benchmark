@@ -1,0 +1,22 @@
+id: p15_reactive_groups
+family: substructure
+title: Identify molecules with named reactive groups
+tier: medium
+category: reactive-groups
+prompt: |
+  In p15_reactive_set.csv find the molecules containing each reactive group, defined by these SMARTS
+  (Mol.HasSubstructMatch, molecules as given):
+    aldehyde          [CX3H1](=O)[#6]
+    acyl_halide       [CX3](=O)[F,Cl,Br,I]
+    epoxide           [C;r3]1[O;r3][C;r3]1
+    isothiocyanate    [NX2]=C=S
+    michael_acceptor  [C;!a]=[C;!a][C;!a]=[OX1]
+  Write answer.json:
+    groups (object)  group name -> list of matching ids (an empty list if none)
+inputs:
+- data/p15_reactive_set.csv
+answer_file: answer.json
+gold: gold/p15_reactive_groups.json
+scoring:
+- key: groups
+  mode: dict_set
