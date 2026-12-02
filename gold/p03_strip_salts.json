@@ -1,0 +1,22 @@
+{
+  "parents": {
+    "SA01": "CC(C)NCC(O)COc1cccc2ccccc12",
+    "SA02": "CC(C)Cc1ccc(C(C)C(=O)[O-])cc1",
+    "SA03": "CN1C(=O)CN=C(c2ccccc2)c2cc(Cl)ccc21",
+    "SA04": "CN(C)CCCN1c2ccccc2Sc2ccc(Cl)cc21",
+    "SA05": "CC(C)NCC(O)COc1ccc(CC(N)=O)cc1",
+    "SA06": "O=C([O-])c1ccccc1O",
+    "SA07": "CCN(CC)CC(=O)Nc1c(C)cccc1C",
+    "SA08": "CC(=O)Nc1ccc(O)cc1",
+    "SA09": "CC(C)c1c(C(=O)Nc2ccccc2)c(-c2ccccc2)c(-c2ccc(F)cc2)n1CC[C@@H](O)C[C@@H](O)CC(=O)[O-]",
+    "SA10": "CN[C@H]1CC[C@@H](c2ccc(Cl)c(Cl)c2)c2ccccc21",
+    "SA11": "Cc1ccc(NC(=O)c2ccc(CN3CCN(C)CC3)cc2)cc1Nc1nccc(-c2cccnc2)n1",
+    "SA12": "CC(C)NCC(O)COc1cccc2ccccc12",
+    "SA13": "[Cl-]",
+    "SA14": "CC(=O)Oc1ccccc1C(=O)O",
+    "SA15": "NCCc1ccc(O)c(O)c1",
+    "SA16": "c1ccccc1",
+    "SA17": "O=C([O-])C(O)C(O)C(=O)[O-]",
+    "SA18": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCOCC1"
+  }
+}
