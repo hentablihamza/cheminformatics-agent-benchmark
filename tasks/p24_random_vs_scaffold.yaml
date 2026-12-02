@@ -1,0 +1,29 @@
+id: p24_random_vs_scaffold
+family: modelling
+title: How much a random split inflates performance
+tier: hard
+category: split-hygiene
+prompt: |
+  Train and evaluate the model of task p22 (RandomForestClassifier(n_estimators=200, random_state=0, n_jobs=1) on
+  Morgan bit vectors, radius 2, 2048 bits, target "label") on two splits of ml_set.csv:
+    random:   sklearn train_test_split(np.arange(N), test_size=0.2, random_state=0)  (row indices)
+    scaffold: the scaffold split defined in task p21
+  Report the ROC-AUC of each on its test set and the inflation = auc_random - auc_scaffold.
+  Write answer.json:
+    auc_random   (float)
+    auc_scaffold (float)
+    inflation    (float)
+inputs:
+- data/ml_set.csv
+answer_file: answer.json
+gold: gold/p24_random_vs_scaffold.json
+scoring:
+- key: auc_random
+  mode: number
+  tol_abs: 0.02
+- key: auc_scaffold
+  mode: number
+  tol_abs: 0.02
+- key: inflation
+  mode: number
+  tol_abs: 0.03
