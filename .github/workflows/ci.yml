@@ -28,8 +28,10 @@ jobs:
           python - <<'PY'
           import re, rdkit
           pinned = re.search(r"^rdkit==(\S+)$", open("requirements.txt").read(), re.M).group(1)
-          assert rdkit.__version__ == pinned, f"RDKit {rdkit.__version__} != pinned {pinned}"
-          print("RDKit", rdkit.__version__, "matches the pin")
+          def norm(v):
+              return ".".join(str(int(p)) if p.isdigit() else p for p in v.split("."))
+          assert norm(rdkit.__version__) == norm(pinned), f"RDKit {rdkit.__version__} != pinned {pinned}"
+          print("RDKit", rdkit.__version__, "matches the pin", pinned)
           PY
 
       - name: Regenerate all gold answers and diff against the committed gold files
