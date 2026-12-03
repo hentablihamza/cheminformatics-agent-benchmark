@@ -19,24 +19,7 @@ tools/      data builder and a grader self-test
 
 Everything is pinned (`requirements.txt`, RDKit `2026.09.3`), every random state is fixed, and fingerprint parameters, `rdFMCS` parameters and timeouts are written into each task prompt. CI runs offline.
 
-## Results
-
-Scorecards are in [`results/`](results/). Environment: Python 3.11.18, RDKit 2026.09.3.
-
-| Family | Baseline passed | Baseline mean score | Null agent passed |
-|---|---|---|---|
-| 1. Parsing & sanitization | 5/5 | 100% | 0/5 |
-| 2. Descriptors & properties | 5/5 | 100% | 0/5 |
-| 3. Substructure & filtering | 5/5 | 100% | 0/5 |
-| 4. Similarity & clustering | 5/5 | 100% | 0/5 |
-| 5. Modelling & evaluation | 5/5 | 100% | 0/5 |
-| **All** | **25/25** | **100%** | **0/25** |
-
-- **Baseline** (`python -m runner.baseline`) is a plain RDKit / scikit-learn script, one function per task, taken from the same reference code that generates the gold files. It is a **sanity check of the graders and of the I/O contract, not a model**: it must score about 100%. It does not measure any AI agent.
-- **Null agent** writes an empty answer and must score 0, which shows the graders cannot be satisfied by doing nothing.
-- `python -m tools.check_graders` also corrupts every gold field in turn and checks that the grader rejects it.
-
-Scorecards for real agents are added by running the runner with that agent's command (see below).
+Scorecards from the runner (JSON files plus a short table) are in [`results/`](results/).
 
 ## The 25 tasks
 
@@ -134,7 +117,7 @@ Scoring modes (see `graders/base.py`): `number` (absolute/relative tolerance), `
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 
-# baseline (should pass 25/25) and the negative control
+# baseline (sanity check of the graders) and the negative control
 python -m runner.run --agent "python -m runner.baseline" --out results/baseline.json
 python -m runner.run --agent "python -m runner.null_agent" --out results/null_agent.json
 
